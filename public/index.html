@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat Practice</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="login-view" class="card">
+        <h1>Chat Practice</h1>
+        <p class="muted">먼저 로그인 제공자를 선택해 주세요.</p>
+        <div id="provider-button-group" class="row">
+          <button type="button" class="provider-login-button" data-provider="google">
+            구글 로그인
+          </button>
+          <button type="button" class="provider-login-button" data-provider="apple">
+            애플 로그인
+          </button>
+          <button type="button" class="provider-login-button" data-provider="kakaotalk">
+            카카오톡 로그인
+          </button>
+        </div>
+
+        <section id="credential-panel" class="login-flow-panel hidden">
+          <p id="credential-title" class="muted"></p>
+          <form id="credential-form" class="login-form">
+            <input id="email-input" type="email" placeholder="email" required />
+            <input id="password-input" type="password" placeholder="password" required />
+            <div class="row">
+              <button type="submit">로그인 진행</button>
+              <button type="button" id="credential-cancel-button">취소</button>
+            </div>
+          </form>
+        </section>
+
+        <section id="nickname-panel" class="login-flow-panel hidden">
+          <p class="muted">처음 로그인한 계정입니다. 닉네임을 입력해 주세요.</p>
+          <form id="nickname-form" class="login-form">
+            <input id="nickname-input" placeholder="nickname" required />
+            <button type="submit">회원가입 완료</button>
+          </form>
+        </section>
+      </section>
+
+      <section id="chat-view" class="hidden">
+        <section class="card">
+          <p id="user-info" class="muted"></p>
+        </section>
+
+        <section class="card">
+          <div class="row">
+            <button id="load-channels-button" disabled>채널 목록 불러오기</button>
+            <select id="channel-select" disabled></select>
+            <button id="join-channel-button" disabled>채널 입장</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <ul id="chat-list" class="chat-list"></ul>
+          <form id="chat-form" class="row">
+            <input id="message-input" placeholder="메시지 입력" disabled />
+            <button type="submit" id="send-button" disabled>전송</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="/config.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

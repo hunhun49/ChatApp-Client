@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1a1a1a;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d9e0ef;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.login-form {
+  display: grid;
+  gap: 8px;
+}
+
+.login-flow-panel {
+  margin-top: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+  height: 36px;
+  border: 1px solid #cdd6e8;
+  border-radius: 6px;
+  padding: 0 10px;
+}
+
+button {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled,
+select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.chat-list {
+  list-style: none;
+  margin: 0 0 10px 0;
+  padding: 10px;
+  border: 1px solid #e0e7f5;
+  border-radius: 8px;
+  height: 320px;
+  overflow-y: auto;
+  background: #fcfdff;
+}
+
+.chat-item {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eff3fa;
+}
+
+.chat-item .meta {
+  font-size: 12px;
+  color: #5b6478;
+}
+
+.muted {
+  color: #5b6478;
+}
+
+.hidden {
+  display: none;
+}
